@@ -1,0 +1,26 @@
+⚠️ IMPORTANT: API KEY REQUIRED ⚠️
+
+Before running the app, you MUST add your OpenWeatherMap API key!
+
+📍 Location: lib/services/weather_service.dart (Line 9)
+
+🔑 Get Your Free API Key:
+   1. Visit: https://openweathermap.org/api
+   2. Click "Sign Up" and create a free account
+   3. Go to your dashboard and find "API keys"
+   4. Copy your API key
+
+✏️ Replace in lib/services/weather_service.dart:
+   
+   Change this:
+   static const String _apiKey = 'YOUR_API_KEY_HERE';
+   
+   To this (with your actual key):
+   static const String _apiKey = 'abc123def456ghi789jkl012mno345pqr';
+
+⏱️ Note: New API keys may take 10-15 minutes to activate!
+
+✅ After adding your API key:
+   flutter run
+
+Happy coding! 🌦️
